@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRAV - Premium & Zamonaviy Restoran</title>
+    <meta name="description"
+        content="KRAV - Toshkentdagi eng zamonaviy va hashamatli restoran. Haqiqiy va takrorlanmas ta'm, yuqori sifatli xizmatlar va mazali menyu.">
+    <meta name="keywords"
+        content="restoran, oziq-ovqat, taomlar, kabob, o'zbek taomlari, yevropa taomlari, Toshkent restoranlari, milliy taomlar, etkazib berish">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://krav-restaurant.uz/">
+    <meta property="og:title" content="KRAV - Premium & Zamonaviy Restoran">
+    <meta property="og:description"
+        content="Eng sara taomlar va premium xizmat ko'rsatish. Hozirroq stol band qiling yoki buyurtma bering!">
+    <meta property="og:image"
+        content="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1000&auto=format&fit=crop">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Nav -->
+    <header class="main-header" id="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="header-logo">
+                <span class="text-red">K</span>RAV
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active" id="nav-link-home">Bosh sahifa</a>
+                <a href="#services" class="nav-link" id="nav-link-services">Xizmatlar</a>
+                <a href="#menu" class="nav-link" id="nav-link-menu">Menyu</a>
+                <a href="#prices" class="nav-link" id="nav-link-prices">Narxlar</a>
+                <a href="#contact" class="nav-link" id="nav-link-contact">Aloqa</a>
+                <button class="btn btn-primary mobile-cta-btn open-modal-btn" id="mobile-nav-cta">Stol band
+                    qilish</button>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+998711234567" class="header-phone" id="header-phone-link">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+998 71 123 45 67</span>
+                </a>
+                <button class="btn btn-outline open-modal-btn" id="header-cta-btn">Stol band qilish</button>
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Menyuni ochish">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle"><i class="fa-solid fa-utensils text-red"></i> Premium Gastronomiya</span>
+                <h1 class="hero-title">Oliy darajadagi did va haqiqiy <span class="text-glow-red">ta'm uyg'unligi</span>
+                </h1>
+                <p class="hero-description">
+                    Siz kutgan takrorlanmas ta'm, zamonaviy interyer va professional xizmatlar. Har bir taomimizda
+                    oshpazlarimizning yuksak mahorati aks etgan.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg open-modal-btn" id="hero-order-btn">
+                        <i class="fa-solid fa-pizza-slice"></i> Buyurtma bering
+                    </button>
+                    <a href="#menu" class="btn btn-outline btn-lg" id="hero-menu-btn">
+                        Menyuni ko'rish
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>15+</h3>
+                        <p>Yillik tajriba</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Noyob taomlar</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100k+</h3>
+                        <p>Mamnun mijozlar</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-container">
+                <div class="hero-image-wrapper">
+                    <div class="image-glow"></div>
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1000&auto=format&fit=crop"
+                        alt="KRAV Premium Steak" class="hero-food-img" id="hero-food-image">
+
+                    <!-- Floating badges -->
+                    <div class="floating-badge badge-1">
+                        <i class="fa-solid fa-star text-yellow"></i>
+                        <div>
+                            <h4>4.9</h4>
+                            <p>Mijozlar bahosi</p>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fa-solid fa-fire text-red"></i>
+                        <div>
+                            <h4>Issiq va yangi</h4>
+                            <p>Tezkor yetkazib berish</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Nega bizni tanlashadi?</span>
+                <h2 class="section-title">Bizning yuqori darajadagi <span class="text-red">xizmatlarimiz</span></h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card" id="service-card-1">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-hat-chef"></i>
+                        <i class="fa-solid fa-pepper-hot backup-icon"></i>
+                    </div>
+                    <h3>Mahoratli oshpazlar</h3>
+                    <p>Xalqaro darajadagi tajribali oshpazlarimiz har bir taomni san'at asariga aylantiradi.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card" id="service-card-2">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3>Tezkor yetkazib berish</h3>
+                    <p>Toshkent shahrining istalgan nuqtasiga taomlarni issiq, mazali va tez fursatda yetkazamiz.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card" id="service-card-3">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <h3>Qulay stol band qilish</h3>
+                    <p>Veb-sayt yoki mobil ilova orqali bir necha soniyada o'zingiz yoqtirgan stolni band qiling.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card" id="service-card-4">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-wine-glass"></i>
+                    </div>
+                    <h3>Maxsus tadbirlar</h3>
+                    <p>Tug'ilgan kunlar, banketlar va korporativ kechalarni yuqori saviyada tashkil etib beramiz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Bizning maxsus menyu</span>
+                <h2 class="section-title">Eng sevimli <span class="text-red">taomlaringiz</span></h2>
+                <div class="title-line"></div>
+            </div>
+
+            <!-- Menu Category Tabs -->
+            <div class="menu-tabs" id="menu-categories">
+                <button class="tab-btn active" data-category="all" id="tab-all">Barchasi</button>
+                <button class="tab-btn" data-category="hot" id="tab-hot">Issiq taomlar</button>
+                <button class="tab-btn" data-category="kabob" id="tab-kabob">Kaboblar</button>
+                <button class="tab-btn" data-category="desert" id="tab-desert">Desertlar</button>
+                <button class="tab-btn" data-category="drink" id="tab-drink">Ichimliklar</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu-items-grid">
+
+                <!-- Item 1 - Hot -->
+                <div class="menu-item-card" data-category="hot" id="menu-item-1">
+                    <div class="menu-item-img-box">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80"
+                            alt="Ribeye Steak">
+                        <span class="menu-item-badge">Top</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <h3>KRAV Ribeye Steyk</h3>
+                        <p class="menu-item-desc">Marmar go'shtdan pishirilgan maxsus sousli steyk, sote sabzavotlar
+                            bilan.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">120 000 UZS</span>
+                            <button class="btn-add-cart open-modal-btn" data-item="Ribeye Steyk" id="btn-add-1"
+                                aria-label="Savatga qo'shish">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 - Kabob -->
+                <div class="menu-item-card" data-category="kabob" id="menu-item-2">
+                    <div class="menu-item-img-box">
+                        <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=600&q=80"
+                            alt="Mol go'shtidan kabob">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <h3>Assorti Kaboblar To'plami</h3>
+                        <p class="menu-item-desc">Gijduvoncha uslubdagi mol va qo'y go'shtidan yumshoqqina pishirilgan
+                            kaboblar.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">145 000 UZS</span>
+                            <button class="btn-add-cart open-modal-btn" data-item="Assorti Kabob" id="btn-add-2"
+                                aria-label="Savatga qo'shish">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 - Hot -->
+                <div class="menu-item-card" data-category="hot" id="menu-item-3">
+                    <div class="menu-item-img-box">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80"
+                            alt="Salmon filet">
+                        <span class="menu-item-badge">Yangi</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <h3>Limonli Salmon File</h3>
+                        <p class="menu-item-desc">Pechda pishirilgan qizil baliq fileti, limon va ismaloqli qaymoqli
+                            sous bilan.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">135 000 UZS</span>
+                            <button class="btn-add-cart open-modal-btn" data-item="Salmon File" id="btn-add-3"
+                                aria-label="Savatga qo'shish">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 - Desert -->
+                <div class="menu-item-card" data-category="desert" id="menu-item-4">
+                    <div class="menu-item-img-box">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80"
+                            alt="Chocolate fondant">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <h3>Maxsus Shokoladli Fondan</h3>
+                        <p class="menu-item-desc">Issiq shokolad vulqoni va vanil muzqaymog'ining uyg'unligi.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">45 000 UZS</span>
+                            <button class="btn-add-cart open-modal-btn" data-item="Shokoladli Fondan" id="btn-add-4"
+                                aria-label="Savatga qo'shish">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 - Drink -->
+                <div class="menu-item-card" data-category="drink" id="menu-item-5">
+                    <div class="menu-item-img-box">
+                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80"
+                            alt="Premium mocktail">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <h3>KRAV Tropik Mokteyl</h3>
+                        <p class="menu-item-desc">Egzotik mevalar, yalpiz va tetiklashtiruvchi soda aralashmasidan
+                            tayyorlangan ichimlik.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">35 000 UZS</span>
+                            <button class="btn-add-cart open-modal-btn" data-item="Tropik Mokteyl" id="btn-add-5"
+                                aria-label="Savatga qo'shish">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 - Kabob -->
+                <div class="menu-item-card" data-category="kabob" id="menu-item-6">
+                    <div class="menu-item-img-box">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80"
+                            alt="Qiymalik kabob">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <h3>Lula Kabob Maxsus</h3>
+                        <p class="menu-item-desc">Yumshoq qiyma go'shtdan lavash va maxsus piyoz garniri bilan birga
+                            tortiladigan kabob.</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">60 000 UZS</span>
+                            <button class="btn-add-cart open-modal-btn" data-item="Lula Kabob" id="btn-add-6"
+                                aria-label="Savatga qo'shish">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Prices / Special Offers Section -->
+    <section class="prices-section" id="prices">
+        <div class="prices-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Siz uchun maxsus narxlar</span>
+                <h2 class="section-title">Kombinatsiyalangan <span class="text-red">to'plamlar</span></h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="prices-grid">
+                <!-- Package 1 -->
+                <div class="price-card" id="price-card-1">
+                    <div class="price-header">
+                        <h3>Lunch Set</h3>
+                        <div class="price-value"><span class="price-amount">85 000</span> <span
+                                class="currency">UZS</span></div>
+                        <p class="price-period">Dushanba - Juma (12:00 - 15:00)</p>
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check text-red"></i> Kun taomi (Sho'rva / Issiq)</li>
+                        <li><i class="fa-solid fa-check text-red"></i> Mavsumiy salat</li>
+                        <li><i class="fa-solid fa-check text-red"></i> Non va Choy/Kofe</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark text-grey"></i> Maxsus desertlar</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark text-grey"></i> VIP xizmat</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block open-modal-btn" data-plan="Lunch Set"
+                        id="btn-buy-plan-1">Buyurtma qilish</button>
+                </div>
+
+                <!-- Package 2 - Popular -->
+                <div class="price-card popular" id="price-card-2">
+                    <span class="popular-tag">Eng mashhur</span>
+                    <div class="price-header">
+                        <h3>Gourmet Kechki Taom</h3>
+                        <div class="price-value"><span class="price-amount">240 000</span> <span
+                                class="currency">UZS</span></div>
+                        <p class="price-period">Har kuni (18:00 - 23:00)</p>
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check text-red"></i> Ribeye steyk yoki Assorti kabob</li>
+                        <li><i class="fa-solid fa-check text-red"></i> Istalgan premium salat</li>
+                        <li><i class="fa-solid fa-check text-red"></i> Shokoladli fondan yoki desert</li>
+                        <li><i class="fa-solid fa-check text-red"></i> Eksklyuziv mokteyl / sharbat</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark text-grey"></i> Premium Stol band qilish (VIP)
+                        </li>
+                    </ul>
+                    <button class="btn btn-primary btn-block open-modal-btn" data-plan="Gourmet Kechki Taom"
+                        id="btn-buy-plan-2">Buyurtma qilish</button>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="price-card" id="price-card-3">
+                    <div class="price-header">
+                        <h3>Premium Oila To'plami</h3>
+                        <div class="price-value"><span class="price-amount">490 000</span> <span
+                                class="currency">UZS</span></div>
+                        <p class="price-period">4 kishi uchun mo'ljallangan</p>
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check text-red"></i> Katta Assorti Kaboblar tepsisi</li>
+                        <li><i class="fa-solid fa-check text-red"></i> 2 xil maxsus salat to'plami</li>
+                        <li><i class="fa-solid fa-check text-red"></i> Katta assorti non va souslar</li>
+                        <li><i class="fa-solid fa-check text-red"></i> 4 ta maxsus ichimlik va desert</li>
+                        <li><i class="fa-solid fa-check text-red"></i> VIP bepul stol band qilish</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block open-modal-btn" data-plan="Oila To'plami"
+                        id="btn-buy-plan-3">Buyurtma qilish</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials/Reviews -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Mijozlarimiz fikrlari</span>
+                <h2 class="section-title">Biz haqimizda nima deyishadi?</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Taomlar juda mazali! Steyklarni pishish darajasi ajoyib. Yetkazib berish ham judayam tez.
+                        Restoran muhiti esa ajoyib darajada sokin va premium."</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80"
+                            alt="Client 1">
+                        <div>
+                            <h4>Sardor Rahimjonov</h4>
+                            <span>Tadbirkor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"KRAV ga oilamiz bilan tez-tez kelib turamiz. Ayniqsa kaboblar to'plami va desertlar bolalarga
+                        juda yoqadi. Xizmat ko'rsatish eng yuqori darajada!"</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80"
+                            alt="Client 2">
+                        <div>
+                            <h4>Shahzoda Malikova</h4>
+                            <span>Dizayner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Biz bilan bog'lanish</span>
+                <h2 class="section-title">Aloqa va <span class="text-red">Manzilimiz</span></h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info & Form -->
+                <div class="contact-info-form">
+                    <div class="contact-details">
+                        <div class="contact-info-item">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Manzilimiz:</h4>
+                                <p>Toshkent shahar, Chilonzor tumani, Lutfiy ko'chasi 45-uy</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4>Telefon raqamlarimiz:</h4>
+                                <p><a href="tel:+998711234567">+998 71 123 45 67</a>, <a href="tel:+998909876543">+998
+                                        90 987 65 43</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h4>Ish vaqti:</h4>
+                                <p>Dushanba - Yakshanba: 10:00 - 23:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="restaurant-contact-form">
+                        <h3>Xabar yo'llash</h3>
+                        <div class="form-group">
+                            <input type="text" id="contact-name" name="name" placeholder="Ismingiz" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="contact-phone" name="phone"
+                                placeholder="Telefon raqamingiz (+998 ...)" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contact-message" name="message" rows="4"
+                                placeholder="Xabaringiz yoki maxsus tilaklaringiz" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="btn-submit-contact">Xabar yuborish</button>
+                        <div class="form-message" id="contact-form-message"></div>
+                    </form>
+                </div>
+
+                <!-- Modern dark themed map mockup -->
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <div class="map-glow"></div>
+                        <div class="map-marker">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div class="pulse"></div>
+                        </div>
+                        <div class="map-card">
+                            <h4>KRAV Premium Restaurant</h4>
+                            <p>Tashkent, Uzbekistan</p>
+                            <a href="https://maps.google.com" target="_blank" class="btn btn-primary btn-sm">Google
+                                Maps'da ochish</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo">
+                    <span class="text-red">K</span>RAV
+                </a>
+                <p>KRAV - lazzat dunyosidagi yo'l ko'rsatuvchingiz. Zamonaviy dunyoda haqiqiy premium sifatga
+                    bag'ishlangan maskan.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Tezkor havolalar</h3>
+                <ul>
+                    <li><a href="#hero">Bosh sahifa</a></li>
+                    <li><a href="#services">Xizmatlarimiz</a></li>
+                    <li><a href="#menu">Bizning menyu</a></li>
+                    <li><a href="#prices">Maxsus takliflar</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h3>Yangiliklardan xabardor bo'ling</h3>
+                <p>Chegirmalar va maxsus takliflarimizni birinchilardan bo'lib oling.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="Email manzilingiz" required>
+                    <button type="submit" aria-label="Obuna bo'lish"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+                <div class="newsletter-message" id="newsletter-msg"></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KRAV Premium Restaurant. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- Booking / Order Modal -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close-btn" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-header">
+                <h2>Stol band qilish & Buyurtma berish</h2>
+                <p>Ma'lumotlaringizni qoldiring, adminlarimiz tez fursatda siz bilan bog'lanishadi.</p>
+            </div>
+
+            <form class="booking-form" id="restaurant-booking-form">
+                <!-- Selection context -->
+                <div class="form-group selected-item-container" id="selected-item-info" style="display: none;">
+                    <label>Tanlangan to'plam/taom:</label>
+                    <input type="text" id="selected-service-input" name="selected_item" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-name">Ismingiz <span class="text-red">*</span></label>
+                    <div class="input-with-icon">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" id="booking-name" name="name" placeholder="Masalan: Dilshod" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-phone">Telefon raqamingiz <span class="text-red">*</span></label>
+                    <div class="input-with-icon">
+                        <i class="fa-solid fa-phone"></i>
+                        <input type="tel" id="booking-phone" name="phone" placeholder="+998 (__) ___-__-__" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="booking-guests">Mehmonlar soni</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-users"></i>
+                            <select id="booking-guests" name="guests">
+                                <option value="1">1 kishi</option>
+                                <option value="2" selected>2 kishi</option>
+                                <option value="3">3 kishi</option>
+                                <option value="4">4 kishi</option>
+                                <option value="5-8">5-8 kishi</option>
+                                <option value="8+">8+ kishi</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-date">Sana va vaqt</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-calendar-days"></i>
+                            <input type="datetime-local" id="booking-date" name="date_time">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-type">Xizmat turi</label>
+                    <div class="booking-type-options">
+                        <label class="radio-card">
+                            <input type="radio" name="order_type" value="booking" checked>
+                            <span class="radio-content">
+                                <i class="fa-solid fa-chair"></i>
+                                <span>Stol band qilish</span>
+                            </span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="order_type" value="delivery">
+                            <span class="radio-content">
+                                <i class="fa-solid fa-truck"></i>
+                                <span>Yetkazib berish</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block" id="btn-submit-booking">Tasdiqlash</button>
+            </form>
+
+            <div class="success-screen" id="booking-success-screen" style="display: none;">
+                <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <h3>Sizning so'rovingiz qabul qilindi!</h3>
+                <p>Tez orada menejerimiz siz bilan bog'lanadi va buyurtmani tasdiqlaydi. KRAV ni tanlaganingiz uchun
+                    rahmat!</p>
+                <button class="btn btn-outline" id="success-close-btn">Yopish</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" id="scroll-top-btn" aria-label="Tepaga chiqish">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
